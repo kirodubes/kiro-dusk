@@ -2,6 +2,27 @@
 
 All notable changes to **kiro-dusk** are documented here. Dates are `YYYY.MM.DD`, newest first.
 
+## 2026.12.08
+
+### What Changed
+- **Config folder created at login** when it is missing (a desktop installed after the user was made never got it from skel), through kiro-seed-config from kiro-system-files.
+- Workspace keys work on Belgian AZERTY (keycodes); volume and mic keys through wpctl.
+- Variety keys: Alt+N/P/F/T and Alt+arrows.
+- Session shown as "Kiro Dusk".
+
+### Technical Details
+- Promoted from the testing twin kiro-dusk-nemesis (50f1320): its tested files copied in, not merged, so the twin's docs and package name stay there.
+- Tested on the twin on picard and riker (logins as new and existing users, break test, ATT install test 2026-12-08).
+
+### Files Modified
+- `dusk-src/config.mk`
+- `dusk-src/dusk.c`
+- `dusk-src/lib/conf.c`
+- `etc/skel/.config/dusk/dusk.cfg`
+- `etc/skel/.config/dusk/keybindings.txt`
+- `usr/bin/exec-dusk`
+- `usr/share/xsessions/dusk.desktop`
+
 ## 2026.11.20
 
 ### What Changed
